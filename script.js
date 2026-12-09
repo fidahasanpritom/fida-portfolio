@@ -411,13 +411,32 @@ document.addEventListener("DOMContentLoaded", () => {
         yearElement.textContent = String(new Date().getFullYear());
     }
 
-    // Native form validation
+    // Contact form validation and duplicate-submit prevention
     const contactForm = document.getElementById("contactForm");
+    const submitButton =
+        contactForm?.querySelector('button[type="submit"]');
+
+    let isSubmitting = false;
 
     contactForm?.addEventListener("submit", event => {
         if (!contactForm.checkValidity()) {
             event.preventDefault();
             contactForm.reportValidity();
+            return;
+        }
+
+        // Stop a second click while the first submission is being sent.
+        if (isSubmitting) {
+            event.preventDefault();
+            return;
+        }
+
+        isSubmitting = true;
+
+        if (submitButton) {
+            submitButton.disabled = true;
+            submitButton.setAttribute("aria-busy", "true");
+            submitButton.textContent = "Sending...";
         }
     });
 });
