@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Personal portfolio of Fida Hasan Pritom, a CSE student interested in software development, web technologies and programming.">
+    <meta name="author" content="Fida Hasan Pritom">
+
+    <meta property="og:title" content="Fida Hasan Pritom | Portfolio">
+    <meta property="og:description" content="Explore my portfolio, skills, projects and credentials.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/profile.jpg">
+    <!-- Replace with your real production URL -->
+    <meta property="og:url" content="https://YOUR-DOMAIN.example/">
+
+    <title>Fida Hasan Pritom | Portfolio</title>
+
+    <link rel="icon" href="assets/profile.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="code-background" aria-hidden="true"></div>
+    <div class="background-overlay" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a href="#home" class="logo" aria-label="Fida, home">
+                FIDA<span>.</span>
+            </a>
+
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certificates" class="nav-link">Certificates</a>
+                <a href="#journey" class="nav-link">Journey</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle"
+                        id="themeToggle"
+                        type="button"
+                        aria-label="Switch to light theme"
+                        title="Switch theme">
+                    <i class="fa-solid fa-sun" aria-hidden="true"></i>
+                </button>
+
+                <button class="menu-toggle"
+                        id="menuToggle"
+                        type="button"
+                        aria-label="Open navigation menu"
+                        aria-controls="navMenu"
+                        aria-expanded="false">
+                    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero section" id="home" aria-labelledby="heroTitle">
+            <div class="container hero-container">
+                <div class="hero-content reveal">
+                    <div class="availability">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Open to learning and opportunities
+                    </div>
+
+                    <p class="hero-intro">Hello, I'm</p>
+
+                    <h1 id="heroTitle">
+                        Fida Hasan
+                        <span class="gradient-text">Pritom</span>
+                    </h1>
+
+                    <h2 class="hero-role">
+                        I'm interested in
+                        <span id="typingText">Web Development</span>
+                        <span class="typing-cursor" aria-hidden="true">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        A Computer Science and Engineering student at
+                        American International University-Bangladesh.
+                        I enjoy learning technology, building digital
+                        experiences and solving problems through code.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-code" aria-hidden="true"></i>
+                            Explore Projects
+                        </a>
+
+                        <a href="assets/Fida-Hasan-Pritom-CV.pdf"
+                           class="btn btn-outline"
+                           download>
+                            <i class="fa-solid fa-download" aria-hidden="true"></i>
+                            Download CV
+                        </a>
+                    </div>
+
+                    <div class="social-links" aria-label="Social profiles">
+                        <a href="https://github.com/fidahasanpritom"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub profile">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/fida-hasan-pritom-44921a381/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn profile">
+                            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="profile-glow" aria-hidden="true"></div>
+
+                    <div class="profile-frame">
+                        <img id="profileImage"
+                             src="./assets/profile.jpg.jpg"
+                             alt="Fida Hasan Pritom"
+                             class="profile-image"
+                             width="600"
+                             height="700"
+                             fetchpriority="high"
+                             decoding="async">
+
+                        <div class="profile-placeholder" id="profilePlaceholder">
+                            <i class="fa-solid fa-user" aria-hidden="true"></i>
+                            <span>Profile photo unavailable</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-code" aria-hidden="true">
+                        <span class="code-red">const</span>
+                        <span class="code-blue">developer</span> =
+                        <span class="code-green">"Fida"</span>;
+                    </div>
+
+                    <div class="floating-badge">
+                        <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+                        Building my future
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </a>
+        </section>
+
+        <!-- About -->
+        <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">INTRODUCTION</span>
+                    <h2 id="aboutTitle">
+                        About <span class="gradient-text">Me</span>
+                    </h2>
+                    <p>Get to know more about my background and interests.</p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content reveal">
+                        <h3>Curious mind. <span class="gradient-text">Creative builder.</span></h3>
+
+                        <p>
+                            I'm Fida Hasan Pritom, a Computer Science and
+                            Engineering student at American International
+                            University-Bangladesh (AIUB).
+                        </p>
+
+                        <p>
+                            I'm interested in programming, web development,
+                            UI/UX design and modern technologies. I enjoy
+                            learning by building practical projects and
+                            continuously improving my technical skills.
+                        </p>
+
+                        <p>
+                            My goal is to develop useful, attractive and
+                            user-friendly digital experiences while growing
+                            as a technology professional.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+                            Let's connect
+                            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <div class="about-info reveal">
+                        <article class="info-card">
+                            <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                            <div>
+                                <h3>Education</h3>
+                                <p>B.Sc. in Computer Science &amp; Engineering</p>
+                            </div>
+                        </article>
+
+                        <article class="info-card">
+                            <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                            <div>
+                                <h3>University</h3>
+                                <p>AIUB</p>
+                            </div>
+                        </article>
+
+                        <article class="info-card">
+                            <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                            <div>
+                                <h3>Interests</h3>
+                                <p>Web Development &amp; Technology</p>
+                            </div>
+                        </article>
+
+                        <article class="info-card">
+                            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                            <div>
+                                <h3>Location</h3>
+                                <p>Dhaka, Bangladesh</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="section skills-section" id="skills" aria-labelledby="skillsTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">WHAT I KNOW</span>
+                    <h2 id="skillsTitle">My <span class="gradient-text">Skills</span></h2>
+                    <p>Technologies and tools I have worked with or am learning.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+                        <h3>Programming</h3>
+                        <div class="skill-tags">
+                            <span>C</span><span>C++</span><span>Python</span><span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></div>
+                        <h3>Web Development</h3>
+                        <div class="skill-tags">
+                            <span>HTML</span><span>CSS</span><span>WordPress</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+                        <h3>Design</h3>
+                        <div class="skill-tags">
+                            <span>Figma</span><span>Photoshop</span><span>Illustrator</span><span>Canva</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i></div>
+                        <h3>Tools &amp; Platforms</h3>
+                        <div class="skill-tags">
+                            <span>Git</span><span>GitHub</span><span>VS Code</span><span>Vercel</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="section projects-section" id="projects" aria-labelledby="projectsTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">MY WORK</span>
+                    <h2 id="projectsTitle">Featured <span class="gradient-text">Projects</span></h2>
+                    <p>A selection of projects I have built and am currently developing.</p>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-cover">
+                            <img src="assets/zakat-1.png"
+                                 alt="Zakat system application screen"
+                                 class="project-cover-image"
+                                 loading="lazy"
+                                 decoding="async">
+                            <span class="project-status completed">Completed</span>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-category">DESKTOP APPLICATION</span>
+                            <h3>Zakat Calculation &amp; Management System</h3>
+                            <p>
+                                A C# Windows Forms application with SQL Server
+                                integration, designed to calculate Zakat and
+                                manage donations, users and transactions.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>C#</span><span>Windows Forms</span>
+                                <span>SQL Server</span><span>ADO.NET</span>
+                            </div>
+
+                            <div class="project-gallery" aria-label="Zakat system screenshots">
+                                <button class="gallery-item"
+                                        type="button"
+                                        data-caption="Zakat System - Screenshot 1"
+                                        aria-label="View Zakat System screenshot 1">
+                                    <img src="assets/zakat-1.png"
+                                         alt="Zakat System Screenshot 1"
+                                         loading="lazy"
+                                         decoding="async">
+                                    <span class="gallery-overlay" aria-hidden="true">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </span>
+                                </button>
+
+                                <button class="gallery-item"
+                                        type="button"
+                                        data-caption="Zakat System - Screenshot 2"
+                                        aria-label="View Zakat System screenshot 2">
+                                    <img src="assets/zakat-2.png"
+                                         alt="Zakat System Screenshot 2"
+                                         loading="lazy"
+                                         decoding="async">
+                                    <span class="gallery-overlay" aria-hidden="true">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </span>
+                                </button>
+
+                                <button class="gallery-item"
+                                        type="button"
+                                        data-caption="Zakat System - Screenshot 3"
+                                        aria-label="View Zakat System screenshot 3">
+                                    <img src="assets/zakat-3.png"
+                                         alt="Zakat System Screenshot 3"
+                                         loading="lazy"
+                                         decoding="async">
+                                    <span class="gallery-overlay" aria-hidden="true">
+                                        <i class="fa-solid fa-expand"></i>
+                                    </span>
+                                </button>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/fidahasanpritom/Zakat-Calculation-Management-System"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="project-link">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                    Source Code
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-cover portfolio-cover">
+                            <div class="mini-code" aria-hidden="true">
+                                <span>01</span>
+                                <span class="code-red">const</span>
+                                <span class="code-blue">portfolio</span> = {<br>
+                                <span>02</span>
+                                &nbsp;name: <span class="code-green">"Fida"</span>,<br>
+                                <span>03</span>
+                                &nbsp;status: <span class="code-green">"Building"</span><br>
+                                <span>04</span>
+                                };
+                            </div>
+                            <span class="project-status progress">In Progress</span>
+                        </div>
+
+                        <div class="project-content">
+                            <span class="project-category">WEB DEVELOPMENT</span>
+                            <h3>Personal Portfolio Website</h3>
+                            <p>
+                                A personal portfolio website showcasing my
+                                background, skills, projects and learning journey,
+                                built with HTML, CSS and JavaScript.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span><span>CSS</span>
+                                <span>JavaScript</span><span>UI/UX</span>
+                            </div>
+
+                            <div class="project-links">
+                                <a href="https://github.com/fidahasanpritom"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="project-link">
+                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                                    GitHub Profile
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificate -->
+        <section class="section certificates-section"
+                 id="certificates"
+                 aria-labelledby="certificatesTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">CREDENTIALS</span>
+                    <h2 id="certificatesTitle">
+                        My <span class="gradient-text">Certificate</span>
+                    </h2>
+                    <p>Training completed through the Cisco Networking Academy program.</p>
+                </div>
+
+                <article class="certificate-card reveal">
+                    <a class="certificate-badge"
+                       href="https://www.credly.com/badges/10fcd1ae-4770-443c-9542-4e11a62ef268/public_url"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Open Cisco badge on Credly">
+                        <img src="assets/cisco-networking-academy-badge.png"
+                             alt="Cisco Networking Academy badge for IT Essentials"
+                             loading="lazy"
+                             decoding="async">
+                        <span>View Credly badge</span>
+                    </a>
+
+                    <div class="certificate-content">
+                        <span class="certificate-label">CISCO NETWORKING ACADEMY</span>
+                        <h3>IT Essentials: PC Hardware and Software</h3>
+
+                        <p class="certificate-recipient">
+                            Awarded to <strong>Md. Fida Hasan Pritom</strong>
+                        </p>
+
+                        <dl class="certificate-meta">
+                            <div>
+                                <dt>Issuer</dt>
+                                <dd>Cisco Networking Academy</dd>
+                            </div>
+                            <div>
+                                <dt>Completion date</dt>
+                                <dd>30 Dec 2022</dd>
+                            </div>
+                        </dl>
+
+                        <div class="certificate-actions">
+                            <a class="btn btn-primary"
+                               href="assets/cisco-it-essentials-certificate.pdf"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                                View certificate
+                            </a>
+
+                            <a class="btn btn-outline"
+                               href="assets/cisco-it-essentials-certificate.pdf"
+                               download>
+                                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                                Download PDF
+                            </a>
+                        </div>
+                    </div>
+
+                    <details class="certificate-preview">
+                        <summary>Preview the certificate on this page</summary>
+                        <object data="assets/cisco-it-essentials-certificate.pdf"
+                                type="application/pdf"
+                                aria-label="Cisco IT Essentials certificate PDF preview">
+                            <p>
+                                This browser cannot preview the PDF.
+                                <a href="assets/cisco-it-essentials-certificate.pdf"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    Open the certificate
+                                </a>.
+                            </p>
+                        </object>
+                    </details>
+                </article>
+            </div>
+        </section>
+
+        <!-- Journey -->
+        <section class="section journey-section" id="journey" aria-labelledby="journeyTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">MY PROGRESS</span>
+                    <h2 id="journeyTitle">My <span class="gradient-text">Journey</span></h2>
+                    <p>A timeline of my education and development.</p>
+                </div>
+
+                <div class="timeline">
+                    <article class="timeline-item reveal">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-label">EDUCATION</span>
+                            <h3>B.Sc. in Computer Science &amp; Engineering</h3>
+                            <h4>American International University-Bangladesh</h4>
+                            <p>Studying computer science, programming, databases and related technologies.</p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-label">PROJECT EXPERIENCE</span>
+                            <h3>Zakat Calculation &amp; Management System</h3>
+                            <h4>Academic Project</h4>
+                            <p>Developed a desktop application using C#, Windows Forms and SQL Server.</p>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item reveal">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <div class="timeline-card">
+                            <span class="timeline-label">CURRENT FOCUS</span>
+                            <h3>Web Development &amp; UI/UX</h3>
+                            <h4>Continuous Learning</h4>
+                            <p>Building my personal portfolio and improving my frontend development and design skills.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">GET IN TOUCH</span>
+                    <h2 id="contactTitle">Let's <span class="gradient-text">Connect</span></h2>
+                    <p>Have a question, opportunity or idea? Feel free to contact me.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal">
+                        <h3>Let's talk about something great.</h3>
+                        <p>
+                            I'm open to connecting with people, discussing
+                            technology and exploring learning or professional
+                            opportunities.
+                        </p>
+
+                        <a href="https://github.com/fidahasanpritom"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="contact-item">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/fida-hasan-pritom-44921a381/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="contact-item">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                    </div>
+
+                    <!-- Replace with your verified FormSubmit email -->
+                    <form class="contact-form reveal"
+                          id="contactForm"
+                          action="https://formsubmit.co/fidahasanpritom2@gmail.com"
+                          method="POST">
+                        <input type="hidden"
+                               name="_subject"
+                               value="New message from Fida's Portfolio">
+                        <input type="hidden" name="_captcha" value="true">
+                        <input type="hidden" name="_template" value="table">
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text"
+                                   id="name"
+                                   name="name"
+                                   placeholder="Enter your name"
+                                   autocomplete="name"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email"
+                                   autocomplete="email"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message"
+                                      name="message"
+                                      rows="5"
+                                      placeholder="Write your message..."
+                                      required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            Send Message
+                        </button>
+
+                        <p class="form-note" id="formNote">
+                            Replace the placeholder email with your verified
+                            FormSubmit email address.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project image lightbox -->
+    <div class="lightbox"
+         id="lightbox"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Project image viewer"
+         aria-hidden="true">
+        <button class="lightbox-close"
+                id="lightboxClose"
+                type="button"
+                aria-label="Close image viewer">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+
+        <button class="lightbox-nav lightbox-prev"
+                id="lightboxPrev"
+                type="button"
+                aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+            <p id="lightboxCaption"></p>
+        </div>
+
+        <button class="lightbox-nav lightbox-next"
+                id="lightboxNext"
+                type="button"
+                aria-label="Next image">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+        </button>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo" aria-label="Fida, back to home">
+                FIDA<span>.</span>
+            </a>
+            <p>Designed &amp; built by Fida Hasan Pritom.</p>
+            <p class="copyright">
+                &copy; <span id="currentYear"></span> All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <button id="backToTop"
+            class="back-to-top"
+            type="button"
+            aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    </button>
+</body>
+</html>
